@@ -6,3 +6,4 @@ keep_vars = true
 [[kv_namespaces]]
 binding = "KV"
 id = "0c7a69ae71bf4af599d7a3ce262f9091"
+# trigger
